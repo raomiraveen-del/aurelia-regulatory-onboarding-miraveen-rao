@@ -1,0 +1,74 @@
+{
+  "news_items": [
+    {
+      "id": "news_001",
+      "title": "Malaysia updates HACCP certification requirements for beverage manufacturers",
+      "summary": "Ministry of Health announces revised HACCP implementation guidelines specifically for beverage production facilities, with emphasis on temperature monitoring at CCPs.",
+      "jurisdiction": "Malaysia",
+      "category": "regulation"
+    },
+    {
+      "id": "news_002",
+      "title": "JAKIM issues new Halal audit guideline for dairy imports",
+      "summary": "The Department of Islamic Development Malaysia releases updated halal certification requirements for imported dairy products, including stricter supplier verification.",
+      "jurisdiction": "Malaysia",
+      "category": "guideline"
+    },
+    {
+      "id": "news_003",
+      "title": "GMP enforcement intensified; MOH to focus on allergen control in bakeries",
+      "summary": "Ministry of Health announces increased inspections of bakery facilities, with special attention to allergen cross-contact prevention and cleaning procedures.",
+      "jurisdiction": "Malaysia",
+      "category": "enforcement"
+    },
+    {
+      "id": "news_004",
+      "title": "Major recall of ready-to-eat meals due to temperature deviation during transport",
+      "summary": "Food company recalls 10,000 units of ready-to-eat meals after audit reveals temperature abuse during cold chain distribution.",
+      "jurisdiction": "Malaysia",
+      "category": "recall"
+    },
+    {
+      "id": "news_005",
+      "title": "New requirements for halal slaughter stunning methods under review",
+      "summary": "JAKIM announces review of stunning conditions for poultry and livestock to align with MS 1500 Annex A requirements.",
+      "jurisdiction": "Malaysia",
+      "category": "regulation"
+    },
+    {
+      "id": "news_006",
+      "title": "Metal detection now mandatory for all processed meat products",
+      "summary": "New regulation requires metal detectors at CCPs for all meat processing facilities to prevent physical contamination.",
+      "jurisdiction": "Malaysia",
+      "category": "regulation"
+    },
+    {
+      "id": "news_007",
+      "title": "JAKIM warns against misleading halal labels with 'ham' and 'bacon' names",
+      "summary": "Halal authority issues directive to remove confusing product names like 'chicken ham' and 'beef bacon' from halal-certified products.",
+      "jurisdiction": "Malaysia",
+      "category": "enforcement"
+    },
+    {
+      "id": "news_008",
+      "title": "Sertu cleansing guidelines updated for shared production lines",
+      "summary": "New guidance on ritual cleansing (sertu) for equipment previously used for non-halal production, including verification procedures.",
+      "jurisdiction": "Malaysia",
+      "category": "guideline"
+    },
+    {
+      "id": "news_009",
+      "title": "Traceability requirements strengthened for food manufacturers",
+      "summary": "Amendments to Food Regulations mandate enhanced batch tracking and recall readiness for all food establishments.",
+      "jurisdiction": "Malaysia",
+      "category": "regulation"
+    },
+    {
+      "id": "news_010",
+      "title": "HACCP team training now mandatory for certified facilities",
+      "summary": "Competent authority requires formal HACCP training certification for all team members responsible for CCP monitoring.",
+      "jurisdiction": "Malaysia",
+      "category": "guideline"
+    }
+  ]
+}
