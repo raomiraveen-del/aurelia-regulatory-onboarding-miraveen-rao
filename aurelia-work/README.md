@@ -20,21 +20,19 @@ This repository contains my work for auRELIA's AI Engineering Week 1 assignment.
 ## Files & Structure
 
 aurelia-regulatory-onboarding-miraveen-rao/
-├── README.md # This file - Technical Note
-├── schema.md # Data model for machine-readable clauses
-├── concept_map.md # How the 3 standards relate
-├── regulatory_questions.md # 15+ regulatory questions
+├── README.md                           # This file - Technical Note
+├── schema.md                           # Data model for machine-readable clauses
+├── concept_map.md                      # How the 3 standards relate
+├── regulatory_questions.md             # 15+ regulatory questions
 ├── outlines/
-│ ├── MS1514_outline.md # GMP structural outline
-│ ├── MS1500_outline.md # HALAL structural outline (combined)
-│ └── MS1480_outline.md # HACCP structural outline
+│   ├── MS1514_outline.md              # GMP structural outline
+│   ├── MS1500_outline.md              # HALAL structural outline (combined)
+│   └── MS1480_outline.md              # HACCP structural outline
 ├── data/
-│ ├── sample_clauses.json # 30+ encoded clauses
-│ └── example_news.json # 10 mock news items
+│   ├── sample_clauses.json            # 30+ encoded clauses
+│   └── example_news.json              # 10 mock news items
 └── prototype/
-└── mapping_prototype.py # Python mapping script
-
----
+    └── mapping_prototype.py           # Python mapping script
 
 ## Schema Explanation
 
