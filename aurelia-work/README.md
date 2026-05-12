@@ -18,6 +18,7 @@ This repository contains my work for auRELIA's AI Engineering Week 1 assignment.
 ---
 
 ## Files & Structure
+
 aurelia-regulatory-onboarding-miraveen-rao/
 ├── README.md # This file - Technical Note
 ├── schema.md # Data model for machine-readable clauses
